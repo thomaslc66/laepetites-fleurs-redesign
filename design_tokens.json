@@ -1,0 +1,661 @@
+{
+  "meta": {
+    "site": "laepetites-fleurs",
+    "style": "warm-artisan",
+    "mood": ["lumineux", "artisanal", "naturel"],
+    "inspiration": "Inspiré par les fleuristes indépendants lausannois et les ateliers floraux alpins — design épuré et photographique qui laisse les fleurs occuper tout l'espace visuel",
+    "generated_at": "2026-06-18",
+    "logo_url": null,
+    "logo_colors_analyzed": [],
+    "reasoning": "Création from scratch — aucun logo ni site existant. Palette construite intégralement depuis les notes designer de l'analyse. Vert foncé primaire #3D5C3A : ancrage valaisan et terreux, distinctif par rapport aux fleuristes à palette rose dominante. Vieux rose #904F47 pour la dimension florale féminine, assombri pour atteindre le ratio WCAG AA minimum de 4.5:1 (calculé : 6.18:1 sur blanc). Crème chaude #FAF7F2 comme fond principal — plus photographique que le blanc pur, s'accorde avec les tons chauds des fleurs. Texte brun #2C2017 (warm near-black) pour la cohérence tonale — jamais de noir froid sur ce design. Cormorant Garamond choisie pour les titres : plus distinctive et raffinée que Playfair Display, grain artisanal légèrement plus condensé, italique très expressif pour les sous-titres et slogans. DM Sans pour le corps : excellent rendu mobile à 14-16px, axe optique variable pour les petites tailles. Dancing Script réservée au slogan uniquement — deux à trois mots maximum, jamais dans les paragraphes. Ombres en rgba(44,32,23,...) dérivées de la couleur texte chaude — cohérence tonale totale, jamais de noir froid dans les ombres. Animations 150-400ms conformément à la recommandation 'site qui respire' de l'analyse."
+  },
+
+  "colors": {
+    "primary":            { "value": "#3D5C3A", "contrast_on_white": "6.77:1",  "contrast_on_surface_alt": "6.37:1",  "usage": "CTA principaux, navigation active, badges de confiance" },
+    "primary_dark":       { "value": "#2C4429", "contrast_on_white": "9.23:1",  "usage": "Hover bouton primaire, liens actifs, ombres de focus" },
+    "primary_light":      { "value": "#6A9466", "contrast_on_white": "3.28:1",  "usage": "Décoratif uniquement — hover léger, fond icône, pas de texte posé dessus" },
+    "primary_pale":       { "value": "#E4F0E3", "usage": "Fond bandeau réassurance, fond carte succès, arrière-plan section accent" },
+
+    "secondary":          { "value": "#904F47", "contrast_on_white": "6.18:1",  "usage": "CTA secondaires, badge mariage, accents floraux foncés" },
+    "secondary_light":    { "value": "#C9847A", "contrast_on_white": "2.83:1",  "usage": "Décoratif uniquement — séparateurs floraux, étoiles d'avis, icônes décoratives" },
+    "secondary_pale":     { "value": "#F5E8E6", "usage": "Fond section mariage, fond carte rose très pâle" },
+
+    "accent":             { "value": "#8FAF8C", "contrast_on_white": "2.31:1",  "usage": "Décoratif uniquement — fond section, icônes vertes, séparateurs naturels" },
+    "accent_pale":        { "value": "#E4F0E3", "usage": "Fond bandeau réassurance, fond badge vert pâle" },
+
+    "surface":            { "value": "#FFFFFF", "usage": "Fond cartes, formulaires, modales" },
+    "surface_alt":        { "value": "#FAF7F2", "usage": "Fond page principal, sections alternées chaudes" },
+    "background":         { "value": "#F2EBE0", "usage": "Fond sections warm, texture sable valaisan" },
+
+    "text_primary":       { "value": "#2C2017", "contrast_on_surface_alt": "13.12:1", "contrast_on_background": "11.95:1", "usage": "Titres H1–H3, texte principal" },
+    "text_secondary":     { "value": "#4A3B34", "contrast_on_surface_alt": "8.70:1",  "contrast_on_background": "7.91:1",  "usage": "Sous-titres, corps de texte courant, paragraphes" },
+    "text_muted":         { "value": "#74594A", "contrast_on_surface_alt": "6.05:1",  "contrast_on_background": "5.51:1",  "usage": "Métadonnées, labels, texte secondaire, placeholders visibles" },
+    "text_on_primary":    { "value": "#FFFFFF", "contrast_on_primary": "6.77:1", "usage": "Texte posé sur fond vert primaire" },
+    "text_on_secondary":  { "value": "#FFFFFF", "contrast_on_secondary": "6.18:1", "usage": "Texte posé sur fond vieux rose secondaire" },
+
+    "border":             { "value": "#D9CFC4", "usage": "Bordures cartes, séparateurs subtils" },
+    "border_strong":      { "value": "#B8A898", "usage": "Bordures accentuées, input actif, lignes séparatrices" },
+    "focus_ring":         { "value": "rgba(61,92,58,0.20)", "usage": "Anneau de focus accessibilité — outline pour navigation clavier" },
+
+    "overlay_hero":       { "value": "rgba(44,32,23,0.38)", "usage": "Overlay semi-transparent sur photo hero pour lisibilité du texte blanc" },
+    "overlay_card_hover": { "value": "rgba(44,32,23,0.12)", "usage": "Overlay léger au survol des cartes photo galerie" },
+
+    "error":              { "value": "#C0392B", "contrast_on_white": "5.05:1",  "usage": "Erreurs formulaire, alertes critiques" },
+    "error_light":        { "value": "#FDECEA", "usage": "Fond message d'erreur" },
+    "success":            { "value": "#2E7D32", "contrast_on_white": "4.69:1",  "usage": "Confirmation envoi formulaire, badge validation" },
+    "success_light":      { "value": "#E8F5E9", "usage": "Fond message de succès" },
+    "warning":            { "value": "#A0620F", "contrast_on_white": "4.63:1",  "usage": "Alertes informatives, mentions importantes" },
+    "warning_light":      { "value": "#FFF3E0", "usage": "Fond avertissement doux" }
+  },
+
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "DM Sans",
+      "accent": "Dancing Script"
+    },
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Dancing+Script:wght@400;600&display=swap",
+    "font_stacks": {
+      "heading": "'Cormorant Garamond', Georgia, 'Times New Roman', serif",
+      "body": "'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+      "accent": "'Dancing Script', cursive"
+    },
+    "scale": {
+      "xs":   "0.75rem",
+      "sm":   "0.875rem",
+      "base": "1rem",
+      "lg":   "1.125rem",
+      "xl":   "1.25rem",
+      "2xl":  "1.5rem",
+      "3xl":  "1.875rem",
+      "4xl":  "2.25rem",
+      "5xl":  "3rem",
+      "6xl":  "3.75rem"
+    },
+    "scale_px": {
+      "xs":   "12px",
+      "sm":   "14px",
+      "base": "16px",
+      "lg":   "18px",
+      "xl":   "20px",
+      "2xl":  "24px",
+      "3xl":  "30px",
+      "4xl":  "36px",
+      "5xl":  "48px",
+      "6xl":  "60px"
+    },
+    "weights": {
+      "light":    300,
+      "regular":  400,
+      "medium":   500,
+      "semibold": 600,
+      "bold":     700
+    },
+    "line_heights": {
+      "tight":   1.2,
+      "snug":    1.35,
+      "normal":  1.5,
+      "relaxed": 1.65,
+      "loose":   2.0
+    },
+    "letter_spacings": {
+      "tighter": "-0.03em",
+      "tight":   "-0.01em",
+      "normal":   "0em",
+      "wide":     "0.06em",
+      "wider":    "0.10em",
+      "widest":   "0.15em"
+    },
+    "usage": {
+      "h1": {
+        "font": "heading", "size": "6xl", "weight": "regular",
+        "line_height": "tight", "letter_spacing": "tight",
+        "note": "Cormorant Garamond 400 — le raffinement vient de la fonte, pas du poids"
+      },
+      "h2": {
+        "font": "heading", "size": "5xl", "weight": "medium",
+        "line_height": "tight", "letter_spacing": "tight"
+      },
+      "h3": {
+        "font": "heading", "size": "4xl", "weight": "medium",
+        "line_height": "snug", "letter_spacing": "normal"
+      },
+      "h4": {
+        "font": "heading", "size": "3xl", "weight": "semibold",
+        "line_height": "snug", "letter_spacing": "normal"
+      },
+      "h5": {
+        "font": "body", "size": "xl", "weight": "semibold",
+        "line_height": "normal", "letter_spacing": "wide",
+        "text_transform": "none"
+      },
+      "body_large": {
+        "font": "body", "size": "lg", "weight": "regular",
+        "line_height": "relaxed", "letter_spacing": "normal"
+      },
+      "body": {
+        "font": "body", "size": "base", "weight": "regular",
+        "line_height": "normal", "letter_spacing": "normal"
+      },
+      "body_small": {
+        "font": "body", "size": "sm", "weight": "regular",
+        "line_height": "normal", "letter_spacing": "normal"
+      },
+      "label_uppercase": {
+        "font": "body", "size": "xs", "weight": "semibold",
+        "line_height": "normal", "letter_spacing": "widest",
+        "text_transform": "uppercase",
+        "note": "Pour les étiquettes de catégorie, titres de section courts"
+      },
+      "caption": {
+        "font": "body", "size": "xs", "weight": "regular",
+        "line_height": "normal", "letter_spacing": "normal"
+      },
+      "slogan": {
+        "font": "accent", "size": "3xl", "weight": "regular",
+        "line_height": "loose", "letter_spacing": "normal",
+        "note": "Dancing Script — slogan hero et signature uniquement, 2-3 mots max, jamais dans les paragraphes"
+      },
+      "nav": {
+        "font": "body", "size": "sm", "weight": "medium",
+        "line_height": "normal", "letter_spacing": "wide"
+      },
+      "button": {
+        "font": "body", "size": "sm", "weight": "semibold",
+        "line_height": "normal", "letter_spacing": "wide"
+      },
+      "blockquote": {
+        "font": "heading", "size": "2xl", "weight": "light",
+        "line_height": "relaxed", "letter_spacing": "tight",
+        "font_style": "italic",
+        "note": "Pour les témoignages clients — italic Cormorant Garamond très élégant"
+      }
+    }
+  },
+
+  "spacing": {
+    "1":  "4px",
+    "2":  "8px",
+    "3":  "12px",
+    "4":  "16px",
+    "5":  "20px",
+    "6":  "24px",
+    "8":  "32px",
+    "10": "40px",
+    "12": "48px",
+    "16": "64px",
+    "20": "80px",
+    "24": "96px",
+    "32": "128px",
+    "section_py":        "80px",
+    "section_py_mobile": "48px",
+    "container_px":      "24px",
+    "container_max":     "1200px",
+    "header_height":     "72px",
+    "header_height_mobile": "60px"
+  },
+
+  "border_radius": {
+    "sm":   "4px",
+    "md":   "8px",
+    "lg":   "12px",
+    "xl":   "16px",
+    "2xl":  "24px",
+    "3xl":  "32px",
+    "full": "9999px",
+    "usage": {
+      "button":         "8px",
+      "button_pill":    "9999px",
+      "card":           "12px",
+      "card_image_top": "12px 12px 0 0",
+      "input":          "8px",
+      "badge":          "9999px",
+      "tag":            "9999px",
+      "image":          "8px",
+      "modal":          "16px",
+      "tooltip":        "6px",
+      "progress":       "9999px"
+    }
+  },
+
+  "shadows": {
+    "xs":          "0 1px 2px rgba(44,32,23,0.06)",
+    "sm":          "0 1px 4px rgba(44,32,23,0.08), 0 1px 2px rgba(44,32,23,0.04)",
+    "md":          "0 4px 12px rgba(44,32,23,0.10), 0 2px 4px rgba(44,32,23,0.06)",
+    "lg":          "0 8px 24px rgba(44,32,23,0.12), 0 4px 8px rgba(44,32,23,0.06)",
+    "xl":          "0 16px 48px rgba(44,32,23,0.14), 0 8px 16px rgba(44,32,23,0.08)",
+    "2xl":         "0 24px 64px rgba(44,32,23,0.18)",
+    "primary":     "0 4px 20px rgba(61,92,58,0.28)",
+    "primary_lg":  "0 8px 32px rgba(61,92,58,0.35)",
+    "secondary":   "0 4px 16px rgba(144,79,71,0.22)",
+    "inner":       "inset 0 2px 4px rgba(44,32,23,0.06)",
+    "focus":       "0 0 0 3px rgba(61,92,58,0.20)",
+    "header":      "0 2px 12px rgba(44,32,23,0.10)",
+    "none":        "none"
+  },
+
+  "animation": {
+    "duration": {
+      "instant": "100ms",
+      "fast":    "150ms",
+      "normal":  "250ms",
+      "slow":    "400ms",
+      "slower":  "600ms"
+    },
+    "easing": {
+      "default": "cubic-bezier(0.4, 0, 0.2, 1)",
+      "ease_in": "cubic-bezier(0.4, 0, 1, 1)",
+      "ease_out": "cubic-bezier(0, 0, 0.2, 1)",
+      "spring":  "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "gentle":  "cubic-bezier(0.25, 0.46, 0.45, 0.94)"
+    },
+    "transitions": {
+      "all":       "all 250ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "colors":    "color 150ms ease, background-color 150ms ease, border-color 150ms ease",
+      "shadow":    "box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1)",
+      "transform": "transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "opacity":   "opacity 250ms ease",
+      "fade_up":   "opacity 400ms ease, transform 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      "card_hover":"box-shadow 250ms ease, transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1)"
+    },
+    "scroll_reveal": {
+      "initial_opacity":    "0",
+      "initial_transform":  "translateY(24px)",
+      "final_opacity":      "1",
+      "final_transform":    "translateY(0)",
+      "duration":           "600ms",
+      "easing":             "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+      "stagger_delay":      "80ms",
+      "note": "Classe .reveal à ajouter sur chaque section, déclenchée par IntersectionObserver"
+    }
+  },
+
+  "breakpoints": {
+    "sm":    "640px",
+    "md":    "768px",
+    "lg":    "1024px",
+    "xl":    "1280px",
+    "2xl":   "1536px",
+    "mobile_max": "639px",
+    "note": "Mobile-first — écrire le CSS mobile par défaut, overrider via @media (min-width: ...)"
+  },
+
+  "components": {
+
+    "button": {
+      "base": {
+        "font_family":     "var(--font-body)",
+        "font_size":       "0.875rem",
+        "font_weight":     "600",
+        "letter_spacing":  "0.06em",
+        "line_height":     "1.5",
+        "padding":         "12px 28px",
+        "border_radius":   "8px",
+        "border_width":    "1.5px",
+        "border_style":    "solid",
+        "transition":      "all 150ms ease",
+        "min_height":      "44px",
+        "cursor":          "pointer",
+        "display":         "inline-flex",
+        "align_items":     "center",
+        "gap":             "8px",
+        "white_space":     "nowrap",
+        "outline_offset":  "2px"
+      },
+      "variants": {
+        "primary": {
+          "background":       "#3D5C3A",
+          "color":            "#FFFFFF",
+          "border_color":     "#3D5C3A",
+          "hover_background": "#2C4429",
+          "hover_border":     "#2C4429",
+          "hover_shadow":     "0 4px 20px rgba(61,92,58,0.28)",
+          "active_background":"#1E3019",
+          "focus_ring":       "0 0 0 3px rgba(61,92,58,0.20)"
+        },
+        "secondary": {
+          "background":       "#904F47",
+          "color":            "#FFFFFF",
+          "border_color":     "#904F47",
+          "hover_background": "#7A3A33",
+          "hover_border":     "#7A3A33",
+          "hover_shadow":     "0 4px 16px rgba(144,79,71,0.22)",
+          "active_background":"#622F2A"
+        },
+        "outline": {
+          "background":      "transparent",
+          "color":           "#3D5C3A",
+          "border_color":    "#3D5C3A",
+          "hover_background":"#3D5C3A",
+          "hover_color":     "#FFFFFF",
+          "hover_border":    "#3D5C3A"
+        },
+        "outline_rose": {
+          "background":      "transparent",
+          "color":           "#904F47",
+          "border_color":    "#904F47",
+          "hover_background":"#904F47",
+          "hover_color":     "#FFFFFF",
+          "hover_border":    "#904F47"
+        },
+        "ghost": {
+          "background":      "transparent",
+          "color":           "#4A3B34",
+          "border_color":    "transparent",
+          "hover_background":"#F2EBE0",
+          "hover_color":     "#2C2017"
+        },
+        "pill_primary": {
+          "extends":        "primary",
+          "border_radius":  "9999px",
+          "padding":        "12px 32px"
+        }
+      },
+      "sizes": {
+        "sm": { "font_size": "0.75rem",  "padding": "8px 20px",  "min_height": "36px" },
+        "md": { "font_size": "0.875rem", "padding": "12px 28px", "min_height": "44px" },
+        "lg": { "font_size": "1rem",     "padding": "14px 36px", "min_height": "52px" }
+      }
+    },
+
+    "card": {
+      "background":         "#FFFFFF",
+      "border":             "1px solid #D9CFC4",
+      "border_radius":      "12px",
+      "padding":            "24px",
+      "shadow":             "0 1px 4px rgba(44,32,23,0.08), 0 1px 2px rgba(44,32,23,0.04)",
+      "hover_shadow":       "0 4px 12px rgba(44,32,23,0.10), 0 2px 4px rgba(44,32,23,0.06)",
+      "hover_transform":    "translateY(-2px)",
+      "transition":         "box-shadow 250ms ease, transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1)",
+      "image_radius_top":   "12px 12px 0 0",
+      "image_aspect_ratio": "4 / 3",
+      "image_object_fit":   "cover",
+      "title_font":         "'Cormorant Garamond', Georgia, serif",
+      "title_color":        "#2C2017",
+      "title_size":         "1.5rem",
+      "title_weight":       "500",
+      "title_line_height":  "1.35",
+      "body_color":         "#4A3B34",
+      "body_size":          "0.9375rem",
+      "body_line_height":   "1.65",
+      "footer_border_top":  "1px solid #D9CFC4",
+      "footer_padding_top": "16px",
+      "tag_background":     "#E4F0E3",
+      "tag_color":          "#3D5C3A",
+      "tag_font_size":      "0.75rem",
+      "tag_font_weight":    "600",
+      "tag_letter_spacing": "0.10em",
+      "tag_text_transform": "uppercase",
+      "tag_radius":         "9999px",
+      "tag_padding":        "4px 12px",
+      "service_card_icon_size": "40px",
+      "service_card_icon_color":"#3D5C3A",
+      "service_card_icon_bg":   "#E4F0E3",
+      "service_card_icon_radius":"9999px"
+    },
+
+    "header": {
+      "background":              "rgba(250,247,242,0.96)",
+      "backdrop_filter":         "blur(8px)",
+      "border_bottom":           "1px solid #D9CFC4",
+      "height":                  "72px",
+      "height_mobile":           "60px",
+      "padding_x":               "24px",
+      "max_width":               "1200px",
+      "position":                "sticky",
+      "top":                     "0",
+      "z_index":                 "100",
+      "logo_font":               "'Cormorant Garamond', Georgia, serif",
+      "logo_color":              "#3D5C3A",
+      "logo_size":               "1.625rem",
+      "logo_weight":             "600",
+      "logo_letter_spacing":     "-0.01em",
+      "logo_lae_style":          "italic font-weight:600",
+      "logo_petites_style":      "font-weight:400",
+      "logo_fleurs_style":       "font-weight:600",
+      "nav_font":                "'DM Sans', system-ui, sans-serif",
+      "nav_color":               "#4A3B34",
+      "nav_size":                "0.875rem",
+      "nav_weight":              "500",
+      "nav_letter_spacing":      "0.06em",
+      "nav_gap":                 "32px",
+      "nav_active_color":        "#3D5C3A",
+      "nav_active_indicator":    "2px solid #3D5C3A",
+      "nav_hover_color":         "#2C2017",
+      "phone_display":           "visible — badge cliquable mobile",
+      "phone_color":             "#3D5C3A",
+      "phone_font_weight":       "600",
+      "phone_font_size":         "0.875rem",
+      "phone_icon_size":         "16px",
+      "scroll_shadow":           "0 2px 12px rgba(44,32,23,0.10)",
+      "burger_color":            "#3D5C3A",
+      "burger_size":             "24px",
+      "mobile_menu_background":  "#FAF7F2",
+      "mobile_menu_padding":     "20px 24px",
+      "mobile_menu_border_top":  "1px solid #D9CFC4",
+      "mobile_nav_item_padding": "14px 0",
+      "mobile_nav_font_size":    "1.125rem"
+    },
+
+    "hero": {
+      "min_height":              "85vh",
+      "min_height_mobile":       "70vh",
+      "background_fallback":     "#8FAF8C",
+      "background_gradient_fallback": "linear-gradient(135deg, #3D5C3A 0%, #8FAF8C 100%)",
+      "overlay":                 "rgba(44,32,23,0.38)",
+      "overlay_gradient":        "linear-gradient(to bottom, rgba(44,32,23,0.18) 0%, rgba(44,32,23,0.52) 100%)",
+      "content_padding_top":     "120px",
+      "content_padding_top_mobile": "90px",
+      "content_max_width":       "720px",
+      "content_alignment":       "left",
+      "title_color":             "#FFFFFF",
+      "title_font":              "'Cormorant Garamond', Georgia, serif",
+      "title_size":              "3.75rem",
+      "title_size_tablet":       "3rem",
+      "title_size_mobile":       "2.5rem",
+      "title_weight":            "400",
+      "title_line_height":       "1.15",
+      "title_letter_spacing":    "-0.01em",
+      "title_italic_em":         true,
+      "subtitle_color":          "rgba(255,255,255,0.90)",
+      "subtitle_font":           "'DM Sans', system-ui, sans-serif",
+      "subtitle_size":           "1.125rem",
+      "subtitle_size_mobile":    "1rem",
+      "subtitle_line_height":    "1.65",
+      "subtitle_max_width":      "600px",
+      "badge_background":        "rgba(255,255,255,0.15)",
+      "badge_border":            "1px solid rgba(255,255,255,0.35)",
+      "badge_color":             "#FFFFFF",
+      "badge_backdrop_filter":   "blur(4px)",
+      "badge_border_radius":     "9999px",
+      "badge_padding":           "8px 20px",
+      "badge_font_size":         "0.875rem",
+      "badge_font_weight":       "600",
+      "cta_gap":                 "16px",
+      "cta_margin_top":          "36px",
+      "cta_stack_mobile":        true,
+      "scroll_indicator_color":  "rgba(255,255,255,0.60)",
+      "scroll_indicator_bottom": "32px"
+    },
+
+    "form": {
+      "container_background":    "#FFFFFF",
+      "container_border":        "1px solid #D9CFC4",
+      "container_border_radius": "16px",
+      "container_padding":       "40px",
+      "container_padding_mobile":"24px",
+      "container_shadow":        "0 8px 24px rgba(44,32,23,0.08)",
+      "input_background":        "#FFFFFF",
+      "input_border":            "1.5px solid #D9CFC4",
+      "input_border_radius":     "8px",
+      "input_padding":           "12px 16px",
+      "input_font":              "'DM Sans', system-ui, sans-serif",
+      "input_font_size":         "1rem",
+      "input_color":             "#2C2017",
+      "input_placeholder_color": "#B8A898",
+      "input_transition":        "border-color 150ms ease, box-shadow 150ms ease",
+      "input_focus_border":      "1.5px solid #3D5C3A",
+      "input_focus_ring":        "0 0 0 3px rgba(61,92,58,0.15)",
+      "input_focus_outline":     "none",
+      "input_error_border":      "1.5px solid #C0392B",
+      "input_error_ring":        "0 0 0 3px rgba(192,57,43,0.12)",
+      "input_disabled_background":"#F2EBE0",
+      "input_disabled_color":    "#B8A898",
+      "input_disabled_cursor":   "not-allowed",
+      "select_padding_right":    "40px",
+      "textarea_min_height":     "120px",
+      "textarea_resize":         "vertical",
+      "label_color":             "#4A3B34",
+      "label_font_size":         "0.875rem",
+      "label_font_weight":       "600",
+      "label_margin_bottom":     "6px",
+      "required_indicator":      "*",
+      "required_color":          "#C0392B",
+      "error_message_color":     "#C0392B",
+      "error_message_font_size": "0.8125rem",
+      "error_message_margin_top":"4px",
+      "error_icon":              "visible",
+      "group_gap":               "20px",
+      "section_gap":             "32px",
+      "submit_variant":          "primary",
+      "submit_size":             "lg",
+      "submit_width_mobile":     "100%",
+      "success_background":      "#E8F5E9",
+      "success_border":          "1px solid #2E7D32",
+      "success_color":           "#2E7D32",
+      "success_border_radius":   "8px",
+      "success_padding":         "16px 20px",
+      "select_options": ["Bouquet", "Mariage", "Deuil", "Événement", "Autre"]
+    },
+
+    "section_reassurance": {
+      "background":       "#E4F0E3",
+      "border_top":       "1px solid rgba(143,175,140,0.40)",
+      "border_bottom":    "1px solid rgba(143,175,140,0.40)",
+      "padding_y":        "40px",
+      "padding_y_mobile": "32px",
+      "layout":           "flex row, wrap on mobile",
+      "item_gap":         "48px",
+      "item_gap_mobile":  "24px",
+      "icon_color":       "#3D5C3A",
+      "icon_size":        "28px",
+      "icon_stroke_width":"1.5",
+      "title_font":       "'DM Sans', system-ui, sans-serif",
+      "title_color":      "#2C2017",
+      "title_size":       "0.9375rem",
+      "title_weight":     "700",
+      "text_color":       "#4A3B34",
+      "text_size":        "0.875rem",
+      "divider_color":    "rgba(143,175,140,0.50)",
+      "divider_width":    "1px",
+      "divider_height":   "40px"
+    },
+
+    "reviews": {
+      "section_background":    "#FAF7F2",
+      "rating_badge_bg":       "#3D5C3A",
+      "rating_badge_color":    "#FFFFFF",
+      "rating_badge_radius":   "9999px",
+      "rating_badge_padding":  "10px 28px",
+      "rating_badge_size":     "1.25rem",
+      "rating_badge_weight":   "700",
+      "card_background":       "#FFFFFF",
+      "card_border":           "1px solid #D9CFC4",
+      "card_border_radius":    "12px",
+      "card_padding":          "28px",
+      "card_shadow":           "0 1px 4px rgba(44,32,23,0.08)",
+      "star_color":            "#C9847A",
+      "star_size":             "1rem",
+      "quote_color":           "#4A3B34",
+      "quote_font":            "'Cormorant Garamond', Georgia, serif",
+      "quote_size":            "1.125rem",
+      "quote_style":           "italic",
+      "quote_line_height":     "1.65",
+      "author_color":          "#2C2017",
+      "author_weight":         "600",
+      "author_size":           "0.875rem",
+      "author_location_color": "#74594A",
+      "author_location_size":  "0.8125rem",
+      "grid_columns_tablet":   "3",
+      "grid_gap":              "20px"
+    },
+
+    "gallery": {
+      "section_background":    "#F2EBE0",
+      "grid_columns_mobile":   "2",
+      "grid_columns_tablet":   "3",
+      "grid_columns_desktop":  "3",
+      "grid_gap":              "12px",
+      "image_border_radius":   "8px",
+      "image_aspect_ratio":    "1 / 1",
+      "image_object_fit":      "cover",
+      "hover_overlay":         "rgba(44,32,23,0.22)",
+      "hover_transform":       "scale(1.03)",
+      "hover_transition":      "transform 300ms ease, opacity 300ms ease",
+      "hover_cursor":          "zoom-in",
+      "filter_bar_margin_bottom": "32px",
+      "filter_gap":            "8px",
+      "filter_active_bg":      "#3D5C3A",
+      "filter_active_color":   "#FFFFFF",
+      "filter_inactive_bg":    "#FFFFFF",
+      "filter_inactive_color": "#4A3B34",
+      "filter_border":         "1px solid #D9CFC4",
+      "filter_border_radius":  "9999px",
+      "filter_padding":        "8px 20px",
+      "filter_font_size":      "0.875rem",
+      "filter_font_weight":    "500",
+      "lightbox_overlay":      "rgba(44,32,23,0.90)",
+      "lightbox_radius":       "8px"
+    },
+
+    "badge_google": {
+      "background":       "#FFFFFF",
+      "border":           "1px solid #D9CFC4",
+      "border_radius":    "12px",
+      "padding":          "16px 28px",
+      "shadow":           "0 4px 12px rgba(44,32,23,0.10)",
+      "display":          "inline-flex",
+      "align_items":      "center",
+      "gap":              "12px",
+      "rating_value_color":"#2C2017",
+      "rating_value_size": "2.25rem",
+      "rating_value_weight":"700",
+      "rating_value_font": "'Cormorant Garamond', Georgia, serif",
+      "star_color":        "#C9847A",
+      "star_size":         "1.25rem",
+      "review_count_color":"#74594A",
+      "review_count_size": "0.875rem",
+      "google_text_color": "#4A3B34",
+      "google_text_size":  "0.875rem"
+    },
+
+    "footer": {
+      "background":        "#2C2017",
+      "border_top":        "3px solid #3D5C3A",
+      "padding_top":       "64px",
+      "padding_bottom":    "32px",
+      "text_color":        "rgba(250,247,242,0.80)",
+      "text_size":         "0.875rem",
+      "heading_color":     "#FAF7F2",
+      "heading_size":      "1rem",
+      "heading_weight":    "600",
+      "heading_font":      "'DM Sans', system-ui, sans-serif",
+      "logo_color":        "#FAF7F2",
+      "logo_font":         "'Cormorant Garamond', Georgia, serif",
+      "logo_size":         "1.5rem",
+      "slogan_color":      "#C9847A",
+      "slogan_font":       "'Dancing Script', cursive",
+      "slogan_size":       "1.25rem",
+      "link_color":        "rgba(250,247,242,0.70)",
+      "link_hover_color":  "#C9847A",
+      "link_transition":   "color 150ms ease",
+      "divider_color":     "rgba(250,247,242,0.12)",
+      "copyright_color":   "rgba(250,247,242,0.45)",
+      "copyright_size":    "0.8125rem",
+      "columns_gap":       "48px"
+    }
+
+  },
+
+  "css_custom_properties": ":root {\n\n  /* ============================================================\n     LAEpTiTes Fleurs — Design Tokens\n     Style : warm-artisan | Généré le 2026-06-18\n     ============================================================ */\n\n  /* Google Fonts — coller dans <head> avant ce bloc :\n     <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n     <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n     <link href=\"https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Dancing+Script:wght@400;600&display=swap\" rel=\"stylesheet\">\n  */\n\n\n  /* ── COULEURS ── */\n\n  /* Primaire — Vert foncé valaisan */\n  --color-primary:           #3D5C3A;\n  --color-primary-dark:      #2C4429;\n  --color-primary-light:     #6A9466;\n  --color-primary-pale:      #E4F0E3;\n\n  /* Secondaire — Vieux rose floral (WCAG AA : 6.18:1 sur blanc) */\n  --color-secondary:         #904F47;\n  --color-secondary-light:   #C9847A;\n  --color-secondary-pale:    #F5E8E6;\n\n  /* Accent — Vert sauge (décoratif uniquement) */\n  --color-accent:            #8FAF8C;\n  --color-accent-pale:       #E4F0E3;\n\n  /* Surfaces et fonds */\n  --color-surface:           #FFFFFF;\n  --color-surface-alt:       #FAF7F2;\n  --color-background:        #F2EBE0;\n\n  /* Textes (tous WCAG AA minimum sur fond crème) */\n  --color-text-primary:      #2C2017;\n  --color-text-secondary:    #4A3B34;\n  --color-text-muted:        #74594A;\n  --color-text-on-primary:   #FFFFFF;\n  --color-text-on-secondary: #FFFFFF;\n\n  /* Bordures et séparateurs */\n  --color-border:            #D9CFC4;\n  --color-border-strong:     #B8A898;\n  --color-focus-ring:        rgba(61, 92, 58, 0.20);\n\n  /* Overlays */\n  --color-overlay-hero:      rgba(44, 32, 23, 0.38);\n  --color-overlay-card:      rgba(44, 32, 23, 0.12);\n\n  /* États */\n  --color-error:             #C0392B;\n  --color-error-light:       #FDECEA;\n  --color-success:           #2E7D32;\n  --color-success-light:     #E8F5E9;\n  --color-warning:           #A0620F;\n  --color-warning-light:     #FFF3E0;\n\n\n  /* ── TYPOGRAPHIE ── */\n\n  --font-heading: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;\n  --font-body:    'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;\n  --font-accent:  'Dancing Script', cursive;\n\n  /* Échelle (12–60px) */\n  --text-xs:   0.75rem;    /* 12px */\n  --text-sm:   0.875rem;   /* 14px */\n  --text-base: 1rem;       /* 16px */\n  --text-lg:   1.125rem;   /* 18px */\n  --text-xl:   1.25rem;    /* 20px */\n  --text-2xl:  1.5rem;     /* 24px */\n  --text-3xl:  1.875rem;   /* 30px */\n  --text-4xl:  2.25rem;    /* 36px */\n  --text-5xl:  3rem;       /* 48px */\n  --text-6xl:  3.75rem;    /* 60px */\n\n  /* Graisses */\n  --fw-light:    300;\n  --fw-regular:  400;\n  --fw-medium:   500;\n  --fw-semibold: 600;\n  --fw-bold:     700;\n\n  /* Interlignage */\n  --lh-tight:   1.2;\n  --lh-snug:    1.35;\n  --lh-normal:  1.5;\n  --lh-relaxed: 1.65;\n  --lh-loose:   2.0;\n\n  /* Espacement de lettres */\n  --ls-tighter: -0.03em;\n  --ls-tight:   -0.01em;\n  --ls-normal:   0em;\n  --ls-wide:     0.06em;\n  --ls-wider:    0.10em;\n  --ls-widest:   0.15em;\n\n\n  /* ── ESPACEMENT (base 4px) ── */\n\n  --space-1:  4px;\n  --space-2:  8px;\n  --space-3:  12px;\n  --space-4:  16px;\n  --space-5:  20px;\n  --space-6:  24px;\n  --space-8:  32px;\n  --space-10: 40px;\n  --space-12: 48px;\n  --space-16: 64px;\n  --space-20: 80px;\n  --space-24: 96px;\n  --space-32: 128px;\n\n  /* Sémantique layout */\n  --section-py:            80px;\n  --section-py-mobile:     48px;\n  --container-px:          24px;\n  --container-max-width:   1200px;\n  --header-height:         72px;\n  --header-height-mobile:  60px;\n\n\n  /* ── BORDER RADIUS ── */\n\n  --radius-sm:     4px;\n  --radius-md:     8px;\n  --radius-lg:     12px;\n  --radius-xl:     16px;\n  --radius-2xl:    24px;\n  --radius-3xl:    32px;\n  --radius-full:   9999px;\n\n  /* Sémantique */\n  --radius-button: 8px;\n  --radius-card:   12px;\n  --radius-input:  8px;\n  --radius-badge:  9999px;\n  --radius-image:  8px;\n  --radius-modal:  16px;\n\n\n  /* ── OMBRES (base brun chaud #2C2017) ── */\n\n  --shadow-xs:          0 1px 2px rgba(44, 32, 23, 0.06);\n  --shadow-sm:          0 1px 4px rgba(44, 32, 23, 0.08), 0 1px 2px rgba(44, 32, 23, 0.04);\n  --shadow-md:          0 4px 12px rgba(44, 32, 23, 0.10), 0 2px 4px rgba(44, 32, 23, 0.06);\n  --shadow-lg:          0 8px 24px rgba(44, 32, 23, 0.12), 0 4px 8px rgba(44, 32, 23, 0.06);\n  --shadow-xl:          0 16px 48px rgba(44, 32, 23, 0.14), 0 8px 16px rgba(44, 32, 23, 0.08);\n  --shadow-2xl:         0 24px 64px rgba(44, 32, 23, 0.18);\n  --shadow-primary:     0 4px 20px rgba(61, 92, 58, 0.28);\n  --shadow-primary-lg:  0 8px 32px rgba(61, 92, 58, 0.35);\n  --shadow-secondary:   0 4px 16px rgba(144, 79, 71, 0.22);\n  --shadow-inner:       inset 0 2px 4px rgba(44, 32, 23, 0.06);\n  --shadow-focus:       0 0 0 3px rgba(61, 92, 58, 0.20);\n  --shadow-header:      0 2px 12px rgba(44, 32, 23, 0.10);\n  --shadow-none:        none;\n\n\n  /* ── TRANSITIONS ET ANIMATIONS ── */\n\n  --duration-instant:  100ms;\n  --duration-fast:     150ms;\n  --duration-normal:   250ms;\n  --duration-slow:     400ms;\n  --duration-slower:   600ms;\n\n  --ease-default:  cubic-bezier(0.4, 0, 0.2, 1);\n  --ease-in:       cubic-bezier(0.4, 0, 1, 1);\n  --ease-out:      cubic-bezier(0, 0, 0.2, 1);\n  --ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1);\n  --ease-gentle:   cubic-bezier(0.25, 0.46, 0.45, 0.94);\n\n  --transition-all:        all 250ms cubic-bezier(0.4, 0, 0.2, 1);\n  --transition-colors:     color 150ms ease, background-color 150ms ease, border-color 150ms ease;\n  --transition-shadow:     box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);\n  --transition-transform:  transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);\n  --transition-opacity:    opacity 250ms ease;\n  --transition-fade-up:    opacity 400ms ease, transform 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94);\n  --transition-card-hover: box-shadow 250ms ease, transform 250ms cubic-bezier(0.34, 1.56, 0.64, 1);\n\n\n  /* ── COMPOSANTS — BOUTONS ── */\n\n  --btn-font:             var(--font-body);\n  --btn-font-size:        var(--text-sm);\n  --btn-font-weight:      var(--fw-semibold);\n  --btn-letter-spacing:   var(--ls-wide);\n  --btn-padding-y:        12px;\n  --btn-padding-x:        28px;\n  --btn-radius:           var(--radius-button);\n  --btn-min-height:       44px;\n  --btn-transition:       var(--transition-all);\n\n  --btn-primary-bg:           var(--color-primary);\n  --btn-primary-color:        #FFFFFF;\n  --btn-primary-border:       var(--color-primary);\n  --btn-primary-hover-bg:     var(--color-primary-dark);\n  --btn-primary-hover-shadow: var(--shadow-primary);\n\n  --btn-secondary-bg:           var(--color-secondary);\n  --btn-secondary-color:        #FFFFFF;\n  --btn-secondary-border:       var(--color-secondary);\n  --btn-secondary-hover-bg:     #7A3A33;\n  --btn-secondary-hover-shadow: var(--shadow-secondary);\n\n  --btn-outline-bg:             transparent;\n  --btn-outline-color:          var(--color-primary);\n  --btn-outline-border:         var(--color-primary);\n  --btn-outline-hover-bg:       var(--color-primary);\n  --btn-outline-hover-color:    #FFFFFF;\n\n\n  /* ── COMPOSANTS — CARTES ── */\n\n  --card-bg:               var(--color-surface);\n  --card-border:           1px solid var(--color-border);\n  --card-radius:           var(--radius-card);\n  --card-padding:          var(--space-6);\n  --card-shadow:           var(--shadow-sm);\n  --card-hover-shadow:     var(--shadow-md);\n  --card-hover-transform:  translateY(-2px);\n  --card-transition:       var(--transition-card-hover);\n  --card-title-font:       var(--font-heading);\n  --card-title-color:      var(--color-text-primary);\n  --card-body-color:       var(--color-text-secondary);\n  --card-tag-bg:           var(--color-accent-pale);\n  --card-tag-color:        var(--color-primary);\n\n\n  /* ── COMPOSANTS — HEADER ── */\n\n  --header-bg:               rgba(250, 247, 242, 0.96);\n  --header-backdrop:         blur(8px);\n  --header-border:           1px solid var(--color-border);\n  --header-height:           72px;\n  --header-z:                100;\n  --header-logo-color:       var(--color-primary);\n  --header-logo-font:        var(--font-heading);\n  --header-logo-size:        1.625rem;\n  --header-nav-color:        var(--color-text-secondary);\n  --header-nav-active:       var(--color-primary);\n  --header-nav-hover:        var(--color-text-primary);\n  --header-scroll-shadow:    var(--shadow-header);\n\n\n  /* ── COMPOSANTS — HERO ── */\n\n  --hero-min-height:           85vh;\n  --hero-bg-fallback:          var(--color-accent);\n  --hero-overlay:              rgba(44, 32, 23, 0.38);\n  --hero-overlay-gradient:     linear-gradient(to bottom, rgba(44, 32, 23, 0.18) 0%, rgba(44, 32, 23, 0.52) 100%);\n  --hero-title-color:          #FFFFFF;\n  --hero-title-size:           var(--text-6xl);\n  --hero-title-size-mobile:    var(--text-4xl);\n  --hero-subtitle-color:       rgba(255, 255, 255, 0.90);\n  --hero-badge-bg:             rgba(255, 255, 255, 0.15);\n  --hero-badge-border:         1px solid rgba(255, 255, 255, 0.35);\n  --hero-badge-color:          #FFFFFF;\n  --hero-badge-backdrop:       blur(4px);\n\n\n  /* ── COMPOSANTS — FORMULAIRE ── */\n\n  --form-input-bg:             var(--color-surface);\n  --form-input-border:         1.5px solid var(--color-border);\n  --form-input-radius:         var(--radius-input);\n  --form-input-padding:        12px 16px;\n  --form-input-font:           var(--font-body);\n  --form-input-size:           var(--text-base);\n  --form-input-color:          var(--color-text-primary);\n  --form-input-placeholder:    var(--color-border-strong);\n  --form-input-focus-border:   1.5px solid var(--color-primary);\n  --form-input-focus-ring:     0 0 0 3px var(--color-focus-ring);\n  --form-input-error-border:   1.5px solid var(--color-error);\n  --form-label-color:          var(--color-text-secondary);\n  --form-label-size:           var(--text-sm);\n  --form-label-weight:         var(--fw-semibold);\n  --form-error-color:          var(--color-error);\n  --form-error-size:           0.8125rem;\n  --form-group-gap:            var(--space-5);\n\n}"
+}

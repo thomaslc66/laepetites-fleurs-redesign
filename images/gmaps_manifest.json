@@ -1,0 +1,81 @@
+{
+  "_source": "Google Maps / Places API",
+  "_license_note": "Photos contributions utilisateurs. Afficher attribution auteur. Placeholder maquette — remplacer par photos client en prod.",
+  "place": {
+    "id": "ChIJi-RwJH3EjkcRVhoMPUWURAg",
+    "name": "LAEpTiTes Fleurs",
+    "address": "Rue du Village 24, 1908 Riddes, Suisse"
+  },
+  "images": [
+    {
+      "file": "gmaps-01.jpg",
+      "width_px": 4000,
+      "height_px": 2252,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-02.jpg",
+      "width_px": 3024,
+      "height_px": 3024,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-03.jpg",
+      "width_px": 2701,
+      "height_px": 4800,
+      "orientation": "portrait",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-04.jpg",
+      "width_px": 2701,
+      "height_px": 4800,
+      "orientation": "portrait",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-05.jpg",
+      "width_px": 2701,
+      "height_px": 4800,
+      "orientation": "portrait",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-06.jpg",
+      "width_px": 3024,
+      "height_px": 3024,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-07.jpg",
+      "width_px": 3024,
+      "height_px": 3024,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-08.jpg",
+      "width_px": 1536,
+      "height_px": 2048,
+      "orientation": "portrait",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-09.jpg",
+      "width_px": 3024,
+      "height_px": 3024,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    },
+    {
+      "file": "gmaps-10.jpg",
+      "width_px": 3024,
+      "height_px": 3024,
+      "orientation": "landscape",
+      "credit": "LAEpTiTes Fleurs"
+    }
+  ]
+}
